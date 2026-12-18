@@ -3,7 +3,7 @@ About snowplow-tracker-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/snowplow-tracker-feedstock/blob/main/LICENSE.txt)
 
-Home: http://snowplow.io
+Home: http://snowplow.io/
 
 Package license: Apache-2.0
 
@@ -192,7 +192,4 @@ Feedstock Maintainers
 =====================
 
 * [@thewchan](https://github.com/thewchan/)
-
-
-<!-- dummy commit to enable rerendering -->
 
