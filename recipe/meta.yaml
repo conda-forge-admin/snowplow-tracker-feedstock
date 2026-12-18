@@ -1,13 +1,13 @@
 {% set name = "snowplow-tracker" %}
-{% set version = "1.1.0" %}
+{% set version = "1.1.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/snowplow_tracker-{{ version }}.tar.gz
-  sha256: 95d8fdc8bd542fd12a0b9a076852239cbaf0599eda8721deaf5f93f7138fe755
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/snowplow_tracker-{{ version }}.tar.gz
+  sha256: dc6aa3d7213c24433b056a83d1218f891ec9a1e964b68f4907959ed670a02219
 
 build:
   noarch: python
